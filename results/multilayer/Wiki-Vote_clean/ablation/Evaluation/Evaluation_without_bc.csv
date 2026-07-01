@@ -1,0 +1,2 @@
+Variant,Final Spread Size,Kendall Tau,Spearman Rho,Community Coverage,Execution Time (s),Peak Memory (MB)
+without_bc,0.879368,0.06449,0.111261,0.142857,0.016607,1.207

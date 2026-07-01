@@ -1,0 +1,2 @@
+top_k,beta,mu,simulations,average_final_spread,runtime_seconds
+50,0.3,0.2,100,0.9635294117647061,0.8287668228149414
